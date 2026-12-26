@@ -22,3 +22,6 @@ extension Trace.Silent {
 
     public func read(from _: some Trace.Carrier, into _: inout Context) {}
 }
+
+extension Trace.Silent: Swift.Equatable {}
+extension Trace.Silent: Swift.Hashable {}
